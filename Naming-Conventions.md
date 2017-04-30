@@ -7,13 +7,13 @@ Los nombres de las acciones, en lo posible, deben ser de la forma
 El verbo debe ser lo mas explicativo posible con respecto a la acción. 
 Sin embargo, las convenciones para el verbo son:
 
-*- filter*
+*- filter*  
 La acción realiza principalmente un filtro de keywords.
 
-*-remove*
+*-remove* 
 La acción realiza remueve keywords dentro de las ksets.
 
-*-save*
+*-save* 
 La acción descarga y guarda ksets de un endpoint remoto.
 
 
